@@ -1,0 +1,11 @@
+{
+  "node": "TheKre8tive",
+  "repo": "FacePrintPay/TheKre8tive",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/TheKre8tive_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 17,
+  "ts": "2026-12-16T12:58:17Z"
+}
